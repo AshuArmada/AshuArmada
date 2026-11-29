@@ -1,14 +1,14 @@
 {
- "fetched": "2026-11-28",
+ "fetched": "2026-11-29",
  "user": {
-  "repos": 16
+  "repos": 17
  },
  "languages": {
   "Python": 1606424,
   "TypeScript": 749637,
-  "JavaScript": 529950,
-  "CSS": 327790,
-  "HTML": 183499,
+  "JavaScript": 588553,
+  "CSS": 340299,
+  "HTML": 199619,
   "Jinja": 17512,
   "C#": 13950,
   "PowerShell": 8632,
@@ -114,21 +114,9 @@
  "commits": [
   {
    "repo": "ReelFactory",
-   "sha": "f919710",
-   "message": "comparision with other products'",
-   "date": "2026-11-22T09:13:25Z"
-  },
-  {
-   "repo": "ReelFactory",
    "sha": "ac2fdd6",
    "message": "Merge pull request #7 from AshuArmada/new",
    "date": "2026-11-23T16:58:03Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "3d61cb4",
-   "message": "chore: refresh profile assets",
-   "date": "2026-11-25T13:20:11Z"
   },
   {
    "repo": "AshuArmada",
@@ -141,6 +129,18 @@
    "sha": "4ebc545",
    "message": "chore: refresh profile assets",
    "date": "2026-11-27T12:56:43Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "fdc4026",
+   "message": "chore: refresh profile assets",
+   "date": "2026-11-28T12:09:28Z"
+  },
+  {
+   "repo": "ShopLedger",
+   "sha": "4bf22c6",
+   "message": "cp1 and cp2",
+   "date": "2026-11-28T16:41:46Z"
   }
  ],
  "contributions": {
