@@ -1,14 +1,14 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "user": {
   "repos": 17
  },
  "languages": {
-  "Python": 1606424,
+  "Python": 1611447,
   "TypeScript": 749637,
-  "JavaScript": 588553,
-  "CSS": 340299,
-  "HTML": 199619,
+  "JavaScript": 594253,
+  "CSS": 351736,
+  "HTML": 212431,
   "Jinja": 17512,
   "C#": 13950,
   "PowerShell": 8632,
@@ -113,34 +113,34 @@
  ],
  "commits": [
   {
-   "repo": "ReelFactory",
-   "sha": "ac2fdd6",
-   "message": "Merge pull request #7 from AshuArmada/new",
-   "date": "2026-11-23T16:58:03Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "4ebc545",
-   "message": "chore: refresh profile assets",
-   "date": "2026-11-27T12:56:43Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "fdc4026",
-   "message": "chore: refresh profile assets",
-   "date": "2026-11-28T12:09:28Z"
-  },
-  {
-   "repo": "ShopLedger",
-   "sha": "4bf22c6",
-   "message": "cp1 and cp2",
-   "date": "2026-11-28T16:41:46Z"
-  },
-  {
    "repo": "AshuArmada",
    "sha": "f7a451f",
    "message": "chore: refresh profile assets",
    "date": "2026-11-29T12:22:02Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "173bc9a",
+   "message": "chore: refresh profile assets",
+   "date": "2026-11-30T14:12:20Z"
+  },
+  {
+   "repo": "ReelFactory",
+   "sha": "90974bd",
+   "message": "feat(renders): delete a job from the Render\u2026",
+   "date": "2026-12-01T09:26:36Z"
+  },
+  {
+   "repo": "ReelFactory",
+   "sha": "b4c6a06",
+   "message": "fix(web): keep Build reachable on Review on\u2026",
+   "date": "2026-12-01T09:38:48Z"
+  },
+  {
+   "repo": "ReelFactory",
+   "sha": "713377f",
+   "message": "Merge pull request #9 from AshuArmada/feat/\u2026",
+   "date": "2026-12-01T10:05:51Z"
   }
  ],
  "contributions": {
