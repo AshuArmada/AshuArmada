@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "user": {
-  "repos": 17
+  "repos": 18
  },
  "languages": {
   "Python": 1611447,
-  "TypeScript": 749637,
+  "TypeScript": 859308,
   "JavaScript": 594253,
   "CSS": 351736,
-  "HTML": 212431,
+  "HTML": 212809,
   "Jinja": 17512,
   "C#": 13950,
   "PowerShell": 8632,
@@ -46,6 +46,16 @@
    "url": "https://github.com/AshuArmada/AshuArmada",
    "description": "I build at the intersection of the web and machine learning \u2014 LLM-backed tools, useful automations, and developer experiences that make complex things easier to understand. Public repositories with a README, updated automatically every...",
    "language": "Python",
+   "fork": false,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1481981984,
+   "name": "Dyno-Dan",
+   "url": "https://github.com/AshuArmada/Dyno-Dan",
+   "description": "Dyno-Dan is a guardrail-protected, Two-Brain autonomous website optimization engine and drop-in DOM SDK. It adapts layout, visual style, section priority, CTA placement, and motion to visitor context without compromising the base site....",
+   "language": "TypeScript",
    "fork": false,
    "archived": false,
    "has_readme": true
@@ -114,33 +124,33 @@
  "commits": [
   {
    "repo": "AshuArmada",
-   "sha": "173bc9a",
-   "message": "chore: refresh profile assets",
-   "date": "2026-11-30T14:12:20Z"
-  },
-  {
-   "repo": "ReelFactory",
-   "sha": "90974bd",
-   "message": "feat(renders): delete a job from the Render\u2026",
-   "date": "2026-12-01T09:26:36Z"
-  },
-  {
-   "repo": "ReelFactory",
-   "sha": "b4c6a06",
-   "message": "fix(web): keep Build reachable on Review on\u2026",
-   "date": "2026-12-01T09:38:48Z"
-  },
-  {
-   "repo": "ReelFactory",
-   "sha": "713377f",
-   "message": "Merge pull request #9 from AshuArmada/feat/\u2026",
-   "date": "2026-12-01T10:05:51Z"
-  },
-  {
-   "repo": "AshuArmada",
    "sha": "9ee0d48",
    "message": "chore: refresh profile assets",
    "date": "2026-12-01T21:48:23Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "13199c7",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-03T02:54:24Z"
+  },
+  {
+   "repo": "Dyno-Dan",
+   "sha": "5c44bcd",
+   "message": "ci: upgrade checkout and setup-node to v6 o\u2026",
+   "date": "2026-12-03T15:42:28Z"
+  },
+  {
+   "repo": "Dyno-Dan",
+   "sha": "8ae9387",
+   "message": "docs: record live GitHub Pages URL and fina\u2026",
+   "date": "2026-12-03T16:29:18Z"
+  },
+  {
+   "repo": "Dyno-Dan",
+   "sha": "9812294",
+   "message": "v2-stage-08(feat): add visitor origin detec\u2026",
+   "date": "2026-12-03T17:24:37Z"
   }
  ],
  "contributions": {
