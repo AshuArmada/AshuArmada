@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "user": {
-  "repos": 18
+  "repos": 17
  },
  "languages": {
   "Python": 1659039,
@@ -13,23 +13,11 @@
   "C#": 13950,
   "PowerShell": 9101,
   "Batchfile": 6395,
-  "C++": 4567,
   "Dockerfile": 3219,
   "Shell": 1995,
-  "Mako": 704,
-  "Java": 29
+  "Mako": 704
  },
  "projects": [
-  {
-   "id": 918906835,
-   "name": "ADA",
-   "url": "https://github.com/AshuArmada/ADA",
-   "description": "programs of algorithms ",
-   "language": "C++",
-   "fork": false,
-   "archived": false,
-   "has_readme": true
-  },
   {
    "id": 1090679248,
    "name": "aqi",
@@ -123,12 +111,6 @@
  ],
  "commits": [
   {
-   "repo": "gitify",
-   "sha": "4a7c4a9",
-   "message": "Add Dyno-Dan adaptive integration and Verce\u2026",
-   "date": "2026-12-08T17:50:05Z"
-  },
-  {
    "repo": "Dyno-Dan",
    "sha": "d38a350",
    "message": "v2-stage-42b(codex): fix YAML block scalar\u2026",
@@ -151,6 +133,12 @@
    "sha": "1467555",
    "message": "chore: refresh profile assets",
    "date": "2026-12-09T17:11:12Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "5b83ea3",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-10T18:44:08Z"
   }
  ],
  "contributions": {
