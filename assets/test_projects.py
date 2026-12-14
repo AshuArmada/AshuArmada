@@ -211,8 +211,10 @@ class GalleryTests(unittest.TestCase):
             self.assertLess(general_block.index('aqi'), general_block.index('spam-ham'))
             dyno_svg = (assets / 'project-4-dark.svg').read_text(encoding='utf-8')
             aqi_svg = (assets / 'project-1-dark.svg').read_text(encoding='utf-8')
-            self.assertIn('01 / STAR PROJECT', dyno_svg)
-            self.assertIn('01 / PUBLIC REPOSITORY', aqi_svg)
+            self.assertIn('>STAR PROJECT</text>', dyno_svg)
+            self.assertIn('>PUBLIC REPOSITORY</text>', aqi_svg)
+            self.assertNotIn('01 / ', dyno_svg)
+            self.assertNotIn('01 / ', aqi_svg)
 
     def test_mismatched_star_markers_fail_without_writing(self):
         gen = module('generate')
