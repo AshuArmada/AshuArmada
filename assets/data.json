@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "user": {
   "repos": 17
  },
  "languages": {
-  "Python": 1659039,
+  "Python": 1665497,
   "TypeScript": 1201398,
   "JavaScript": 1147541,
   "CSS": 397134,
@@ -32,7 +32,7 @@
    "id": 1322846750,
    "name": "AshuArmada",
    "url": "https://github.com/AshuArmada/AshuArmada",
-   "description": "I build at the intersection of the web and machine learning \u2014 LLM-backed tools, useful automations, and developer experiences that make complex things easier to understand. Public repositories with a README, updated automatically every...",
+   "description": "I build at the intersection of the web and machine learning \u2014 LLM-backed tools, useful automations, and developer experiences that make complex things easier to understand. Highlighted repositories \u2014 flagship builds leading my work.",
    "language": "Python",
    "fork": false,
    "archived": false,
@@ -111,34 +111,34 @@
  ],
  "commits": [
   {
-   "repo": "gitify",
-   "sha": "36b3275",
-   "message": "Pin Gitify CI e2e runner to ubuntu-24.04 fo\u2026",
-   "date": "2026-12-08T18:28:33Z"
+   "repo": "study",
+   "sha": "1e78734",
+   "message": "selection sort (no need to change for dupli\u2026",
+   "date": "2026-12-14T10:44:36Z"
   },
   {
-   "repo": "gitify",
-   "sha": "b5de872",
-   "message": "Force Gitify Intro view on Dyno URL params\u2026",
-   "date": "2026-12-08T18:55:40Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "5b83ea3",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-10T18:44:08Z"
+   "repo": "study",
+   "sha": "9ed6f01",
+   "message": "bubble sort done",
+   "date": "2026-12-14T11:06:21Z"
   },
   {
    "repo": "AshuArmada",
-   "sha": "4fc47e0",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-11T19:57:50Z"
+   "sha": "a8804f5",
+   "message": "Merge pull request #1 from AshuArmada/AshuA\u2026",
+   "date": "2026-12-14T11:28:43Z"
   },
   {
    "repo": "AshuArmada",
-   "sha": "e867950",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-12T18:45:12Z"
+   "sha": "7d9b9cd",
+   "message": "fix: remove serial numbers from project car\u2026",
+   "date": "2026-12-14T11:31:44Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "3108151",
+   "message": "Merge pull request #2 from AshuArmada/AshuA\u2026",
+   "date": "2026-12-14T11:41:58Z"
   }
  ],
  "contributions": {
