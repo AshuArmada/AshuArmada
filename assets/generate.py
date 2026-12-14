@@ -75,7 +75,7 @@ PROJECT_START = '<!-- PROJECTS:START -->'
 PROJECT_END = '<!-- PROJECTS:END -->'
 
 
-def project(t, p, number, featured=False):
+def project(t, p, featured=False):
     name = p['name']
     accent = t['cards'][int(p['id']) % len(t['cards'])]
     wash = f'card-wash-{int(p["id"])}'
@@ -95,7 +95,7 @@ def project(t, p, number, featured=False):
     b += rect(1, 1, 438, 231, f'url(#{wash})', 14)
     b += rect(24, 1, 88, 4, accent, 2)
     b += f'<path d="M350 16h64v64M366 16v48h48" fill="none" stroke="{accent}" stroke-opacity=".12"/>'
-    b += text(24, 34, f'{number:02d} / {status}', accent if featured else t['dim'], 11, 700 if featured else 400, True)
+    b += text(24, 34, status, accent if featured else t['dim'], 11, 700 if featured else 400, True)
     b += text(401, 36, '\u2197', accent, 24)
     for i, line in enumerate(names):
         b += text(24, 72+i*24, line, accent, 19, 700, True)
@@ -275,13 +275,13 @@ def build():
     star_projects, general_projects = split_projects(projects)
     readme_path, readme, has_star_section = updated_readme(projects, star_projects, general_projects)
     if has_star_section:
-        for number, p in enumerate(star_projects, 1):
-            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=True)
-        for number, p in enumerate(general_projects, 1):
-            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=False)
+        for p in star_projects:
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p: project(t, p, featured=True)
+        for p in general_projects:
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p: project(t, p, featured=False)
     else:
-        for number, p in enumerate(projects, 1):
-            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=False)
+        for p in projects:
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p: project(t, p, featured=False)
     for theme, tokens in THEMES.items():
         for name, builder in builders.items():
             (OUT/f'{name}-{theme}.svg').write_text(builder(tokens), encoding='utf-8')
