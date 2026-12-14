@@ -175,6 +175,57 @@ class GalleryTests(unittest.TestCase):
             self.assertEqual(readme.read_text(encoding='utf-8'), 'Manual content')
             self.assertEqual(list((root / 'assets').iterdir()), [])
 
+    def test_star_projects_separated_ordered_and_labeled(self):
+        gen = module('generate')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            assets = root / 'assets'
+            assets.mkdir()
+            readme = root / 'README.md'
+            readme.write_text(
+                'Top\n<!-- STAR_PROJECTS:START -->\nold\n<!-- STAR_PROJECTS:END -->\n'
+                'Mid\n<!-- PROJECTS:START -->\nold\n<!-- PROJECTS:END -->\nBottom',
+                encoding='utf-8',
+            )
+            data = {
+                **gen.DATA,
+                'projects': [
+                    {'id': 1, 'name': 'aqi', 'has_readme': True, 'url': 'https://github.com/example/aqi'},
+                    {'id': 2, 'name': 'informer-', 'has_readme': True, 'url': 'https://github.com/example/informer-'},
+                    {'id': 3, 'name': 'ReelFactory', 'has_readme': True, 'url': 'https://github.com/example/ReelFactory'},
+                    {'id': 4, 'name': 'Dyno-Dan', 'has_readme': True, 'url': 'https://github.com/example/Dyno-Dan'},
+                    {'id': 5, 'name': 'spam-ham', 'has_readme': True, 'url': 'https://github.com/example/spam-ham'},
+                ],
+            }
+            with patch.object(gen, 'OUT', assets), patch.object(gen, 'DATA', data):
+                gen.build()
+            content = readme.read_text(encoding='utf-8')
+            star_block = content.split(gen.STAR_START)[1].split(gen.STAR_END)[0]
+            general_block = content.split(gen.PROJECT_START)[1].split(gen.PROJECT_END)[0]
+            self.assertLess(star_block.index('Dyno-Dan'), star_block.index('ReelFactory'))
+            self.assertLess(star_block.index('ReelFactory'), star_block.index('informer-'))
+            self.assertNotIn('aqi', star_block)
+            self.assertNotIn('Dyno-Dan', general_block)
+            self.assertNotIn('ReelFactory', general_block)
+            self.assertNotIn('informer-', general_block)
+            self.assertLess(general_block.index('aqi'), general_block.index('spam-ham'))
+            dyno_svg = (assets / 'project-4-dark.svg').read_text(encoding='utf-8')
+            aqi_svg = (assets / 'project-1-dark.svg').read_text(encoding='utf-8')
+            self.assertIn('01 / STAR PROJECT', dyno_svg)
+            self.assertIn('01 / PUBLIC REPOSITORY', aqi_svg)
+
+    def test_mismatched_star_markers_fail_without_writing(self):
+        gen = module('generate')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'assets').mkdir()
+            readme = root / 'README.md'
+            readme.write_text('<!-- STAR_PROJECTS:START -->\n<!-- PROJECTS:START -->\n<!-- PROJECTS:END -->', encoding='utf-8')
+            with patch.object(gen, 'OUT', root / 'assets'), patch.object(gen, 'DATA', {**gen.DATA, 'projects': []}):
+                with self.assertRaises(ValueError):
+                    gen.build()
+            self.assertEqual(list((root / 'assets').iterdir()), [])
+
 
 if __name__ == '__main__':
     unittest.main()

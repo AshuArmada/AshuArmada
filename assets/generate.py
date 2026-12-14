@@ -68,24 +68,34 @@ def header(t):
     return svg(900, 330, 'Ashutosh Thakur. Full-stack developer / AI & ML. Open to collaboration.', b)
 
 
+STAR_PROJECTS = ('Dyno-Dan', 'ReelFactory', 'informer-')
+STAR_START = '<!-- STAR_PROJECTS:START -->'
+STAR_END = '<!-- STAR_PROJECTS:END -->'
 PROJECT_START = '<!-- PROJECTS:START -->'
 PROJECT_END = '<!-- PROJECTS:END -->'
 
 
-def project(t, p, number):
+def project(t, p, number, featured=False):
     name = p['name']
     accent = t['cards'][int(p['id']) % len(t['cards'])]
     wash = f'card-wash-{int(p["id"])}'
     description = p.get('description') or 'Explore the code and project details on GitHub.'
     names = textwrap.wrap(name, width=32, max_lines=2, placeholder='...')
     lines = textwrap.wrap(description, width=49, max_lines=2, placeholder='...')
-    status = 'ARCHIVED' if p.get('archived') else ('FORK' if p.get('fork') else 'PUBLIC REPOSITORY')
+    if p.get('archived'):
+        status = 'ARCHIVED'
+    elif p.get('fork'):
+        status = 'FORK'
+    elif featured:
+        status = 'STAR PROJECT'
+    else:
+        status = 'PUBLIC REPOSITORY'
     b = f'<defs><linearGradient id="{wash}" x2="1" y2="1"><stop stop-color="{accent}" stop-opacity=".16"/><stop offset="1" stop-color="{accent}" stop-opacity=".02"/></linearGradient></defs>'
     b += rect(1, 1, 438, 231, t['panel'], 14, t['line'])
     b += rect(1, 1, 438, 231, f'url(#{wash})', 14)
     b += rect(24, 1, 88, 4, accent, 2)
     b += f'<path d="M350 16h64v64M366 16v48h48" fill="none" stroke="{accent}" stroke-opacity=".12"/>'
-    b += text(24, 34, f'{number:02d} / {status}', t['dim'], 11, 400, True)
+    b += text(24, 34, f'{number:02d} / {status}', accent if featured else t['dim'], 11, 700 if featured else 400, True)
     b += text(401, 36, '\u2197', accent, 24)
     for i, line in enumerate(names):
         b += text(24, 72+i*24, line, accent, 19, 700, True)
@@ -96,7 +106,16 @@ def project(t, p, number):
     return svg(440, 232, f'{name}: {description}', b)
 
 
-def project_gallery(projects):
+def split_projects(projects):
+    """Split README-enabled projects into curated star projects (in order) and general repos."""
+    by_name = {p['name'].casefold(): p for p in projects}
+    star_keys = {name.casefold() for name in STAR_PROJECTS}
+    star = [by_name[name.casefold()] for name in STAR_PROJECTS if name.casefold() in by_name]
+    general = [p for p in projects if p['name'].casefold() not in star_keys]
+    return star, general
+
+
+def project_gallery(projects, empty_message='No public repositories with a README to show yet.'):
     cards = []
     for p in projects:
         # GitHub's numeric repository ID survives renames and is safe in filenames.
@@ -106,27 +125,45 @@ def project_gallery(projects):
         cards.append(f'<a href="{url}"><picture><source media="(prefers-color-scheme: dark)" '
                      f'srcset="{stem}-dark.svg" /><img src="{stem}-light.svg" width="49%" '
                      f'alt="{alt}" /></picture></a>')
-    return '\n'.join(cards) if cards else 'No public repositories with a README to show yet.'
+    return '\n'.join(cards) if cards else empty_message
 
 
-def updated_readme(projects):
+def replace_block(content, start, end, replacement, label):
+    if content.count(start) != 1 or content.count(end) != 1 or content.index(start) > content.index(end):
+        raise ValueError(f'README must contain exactly one {label} block')
+    before, rest = content.split(start)
+    _, after = rest.split(end)
+    return before + start + '\n' + replacement + '\n' + end + after
+
+
+def updated_readme(projects, star_projects, general_projects):
     path = OUT.parent / 'README.md'
     content = path.read_text(encoding='utf-8')
-    if content.count(PROJECT_START) != 1 or content.count(PROJECT_END) != 1:
-        raise ValueError('README must contain exactly one PROJECTS:START / PROJECTS:END block')
-    before, rest = content.split(PROJECT_START)
-    _, after = rest.split(PROJECT_END)
-    content = before + PROJECT_START + '\n' + project_gallery(projects) + '\n' + PROJECT_END + after
+    has_star_section = STAR_START in content or STAR_END in content
+    if has_star_section:
+        content = replace_block(
+            content, STAR_START, STAR_END,
+            project_gallery(star_projects, 'No star repositories to show yet.'),
+            'STAR_PROJECTS:START / STAR_PROJECTS:END',
+        )
+        general = general_projects
+    else:
+        general = projects
+    content = replace_block(
+        content, PROJECT_START, PROJECT_END,
+        project_gallery(general),
+        'PROJECTS:START / PROJECTS:END',
+    )
     start, end = '<!-- CONTRIBUTIONS:START -->', '<!-- CONTRIBUTIONS:END -->'
     if start in content or end in content:
-        if content.count(start) != 1 or content.count(end) != 1:
-            raise ValueError('README contribution markers must appear exactly once')
-        before, rest = content.split(start)
-        _, after = rest.split(end)
         links = [f'<a href="{escape(p["url"], quote=True)}">{escape(p["repo"])} #{p["number"]}</a>'
                  for p in DATA.get('contributions', {}).get('items', [])]
-        content = before + start + '\n' + ' ? '.join(links) + '\n' + end + after
-    return path, content
+        content = replace_block(
+            content, start, end,
+            ' ? '.join(links),
+            'CONTRIBUTIONS:START / CONTRIBUTIONS:END',
+        )
+    return path, content, has_star_section
 
 
 def activity(t):
@@ -235,9 +272,16 @@ def build():
         raise ValueError('README metadata is missing. Run python assets/fetch.py first.')
     projects = sorted((p for p in DATA['projects'] if p['has_readme']),
                       key=lambda p: p['name'].casefold())
-    readme_path, readme = updated_readme(projects)
-    for number, p in enumerate(projects, 1):
-        builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n)
+    star_projects, general_projects = split_projects(projects)
+    readme_path, readme, has_star_section = updated_readme(projects, star_projects, general_projects)
+    if has_star_section:
+        for number, p in enumerate(star_projects, 1):
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=True)
+        for number, p in enumerate(general_projects, 1):
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=False)
+    else:
+        for number, p in enumerate(projects, 1):
+            builders[f'project-{int(p["id"])}'] = lambda t, p=p, n=number: project(t, p, n, featured=False)
     for theme, tokens in THEMES.items():
         for name, builder in builders.items():
             (OUT/f'{name}-{theme}.svg').write_text(builder(tokens), encoding='utf-8')
