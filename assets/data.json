@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "user": {
   "repos": 17
  },
  "languages": {
   "Python": 1665497,
-  "TypeScript": 1201398,
-  "JavaScript": 1147541,
-  "CSS": 397134,
+  "TypeScript": 1229247,
+  "JavaScript": 1148116,
+  "CSS": 401120,
   "HTML": 225633,
   "Jinja": 17512,
   "C#": 13950,
   "PowerShell": 9101,
   "Batchfile": 6395,
   "Dockerfile": 3219,
-  "Shell": 1995,
+  "Shell": 2284,
   "Mako": 704
  },
  "projects": [
@@ -42,7 +42,7 @@
    "id": 1481981984,
    "name": "Dyno-Dan",
    "url": "https://github.com/AshuArmada/Dyno-Dan",
-   "description": "Dyno-Dan is a guardrail-protected, Two-Brain autonomous website optimization engine and drop-in DOM SDK. It adapts layout, visual style, section priority, CTA placement, and motion to visitor context without compromising the base site....",
+   "description": "One script tag; each visitor gets a layout, colours, and motion suited to their region, season, device, and network\u00e2\u20ac\u201dand a math-based safety gate makes sure no change ever breaks the page. Dyno-Dan is a drop-in DOM SDK, autonomous...",
    "language": "TypeScript",
    "fork": false,
    "archived": false,
@@ -111,24 +111,6 @@
  ],
  "commits": [
   {
-   "repo": "study",
-   "sha": "1e78734",
-   "message": "selection sort (no need to change for dupli\u2026",
-   "date": "2026-12-14T10:44:36Z"
-  },
-  {
-   "repo": "study",
-   "sha": "9ed6f01",
-   "message": "bubble sort done",
-   "date": "2026-12-14T11:06:21Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "211dbb1",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-14T19:52:55Z"
-  },
-  {
    "repo": "AshuArmada",
    "sha": "4dff073",
    "message": "chore: refresh profile assets",
@@ -139,6 +121,24 @@
    "sha": "8f04592",
    "message": "chore: refresh profile assets",
    "date": "2026-12-16T14:44:04Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "5376844",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-17T10:18:43Z"
+  },
+  {
+   "repo": "Dyno-Dan",
+   "sha": "7512933",
+   "message": "v2-stage-45(codex): add PR-only workflow gu\u2026",
+   "date": "2026-12-18T06:01:34Z"
+  },
+  {
+   "repo": "Dyno-Dan",
+   "sha": "2fd4447",
+   "message": "Merge pull request #1 from AshuArmada/feat/\u2026",
+   "date": "2026-12-18T06:12:44Z"
   }
  ],
  "contributions": {
