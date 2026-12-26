@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "user": {
-  "repos": 19
+  "repos": 20
  },
  "languages": {
   "TypeScript": 12198513,
-  "Python": 4559603,
-  "JavaScript": 1362244,
-  "CSS": 450247,
-  "HTML": 240268,
+  "Python": 8460257,
+  "JavaScript": 1415308,
+  "CSS": 475675,
+  "HTML": 241870,
   "MDX": 46735,
   "Jinja": 17512,
   "C#": 13950,
   "Shell": 11453,
   "PowerShell": 10885,
-  "Dockerfile": 7517,
+  "Dockerfile": 8039,
   "Batchfile": 7040,
   "Mako": 704
  },
@@ -80,6 +80,16 @@
    "has_readme": true
   },
   {
+   "id": 1512271240,
+   "name": "legacy2mcp",
+   "url": "https://github.com/AshuArmada/legacy2mcp",
+   "description": "Built for insurance and regulated enterprises: legacy2mcp helps insurers, third-party administrators (TPAs), claims operations and compliance teams safely connect AI agents",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
    "id": 1294163791,
    "name": "nexus-retool",
    "url": "https://github.com/AshuArmada/nexus-retool",
@@ -132,44 +142,51 @@
  ],
  "commits": [
   {
-   "repo": "AshuArmada",
-   "sha": "26d3e24",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-23T10:40:31Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "1fcefe0",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-24T10:48:33Z"
-  },
-  {
-   "repo": "cve-lite-cli",
-   "sha": "fd53676",
-   "message": "chore: list the GitHub page URL of the fund\u2026",
-   "date": "2026-12-24T15:56:14Z"
-  },
-  {
-   "repo": "cve-lite-cli",
-   "sha": "ae354a0",
-   "message": "docs: add a per-release accuracy and health\u2026",
-   "date": "2026-12-24T16:17:31Z"
-  },
-  {
    "repo": "cve-lite-cli",
    "sha": "76cfbcc",
    "message": "docs: store the accuracy and health measure\u2026",
    "date": "2026-12-24T16:56:13Z"
+  },
+  {
+   "repo": "legacy2mcp",
+   "sha": "61ae430",
+   "message": "docs(analyze): explain comments and docstri\u2026",
+   "date": "2026-12-24T17:50:50Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "06c9fc7",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-25T10:57:28Z"
+  },
+  {
+   "repo": "legacy2mcp",
+   "sha": "cfb7dca",
+   "message": "docs: add the one-command openIMIS demo vid\u2026",
+   "date": "2026-12-25T17:25:59Z"
+  },
+  {
+   "repo": "legacy2mcp",
+   "sha": "aff82e0",
+   "message": "fix(deps): allow zeep 5 on Python 3.11+ (GH\u2026",
+   "date": "2026-12-25T17:38:45Z"
   }
  ],
  "contributions": {
-  "total": 29,
+  "total": 30,
   "items": [
    {
     "repo": "OWASP/cve-lite-cli",
     "number": 2457,
     "title": "fix: honor prodOnly for Yarn Berry lockfiles",
     "url": "https://github.com/OWASP/cve-lite-cli/pull/2457",
+    "state": "open"
+   },
+   {
+    "repo": "OWASP/legacy2mcp",
+    "number": 363,
+    "title": "fix(db): validate filterable_columns against columns allowlist",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/363",
     "state": "open"
    },
    {
@@ -198,13 +215,6 @@
     "number": 17,
     "title": "mobile view problems resolved",
     "url": "https://github.com/DhruvSharma-05/crafted-captured/pull/17",
-    "state": "merged"
-   },
-   {
-    "repo": "DhruvSharma-05/crafted-captured",
-    "number": 16,
-    "title": "Gurkirat3",
-    "url": "https://github.com/DhruvSharma-05/crafted-captured/pull/16",
     "state": "merged"
    }
   ]
