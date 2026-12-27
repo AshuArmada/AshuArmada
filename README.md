@@ -63,7 +63,7 @@ I build at the intersection of **the web and machine learning** — LLM-backed t
 </picture>
 
 <!-- CONTRIBUTIONS:START -->
-<a href="https://github.com/OWASP/cve-lite-cli/pull/2457">OWASP/cve-lite-cli #2457</a> ? <a href="https://github.com/OWASP/legacy2mcp/pull/363">OWASP/legacy2mcp #363</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2458">OWASP/cve-lite-cli #2458</a> ? <a href="https://github.com/precogly/precogly/pull/772">precogly/precogly #772</a> ? <a href="https://github.com/DhruvSharma-05/crafted-captured/pull/18">DhruvSharma-05/crafted-captured #18</a> ? <a href="https://github.com/DhruvSharma-05/crafted-captured/pull/17">DhruvSharma-05/crafted-captured #17</a>
+<a href="https://github.com/OWASP/cve-lite-cli/pull/2458">OWASP/cve-lite-cli #2458</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2457">OWASP/cve-lite-cli #2457</a> ? <a href="https://github.com/OWASP/legacy2mcp/pull/378">OWASP/legacy2mcp #378</a> ? <a href="https://github.com/OWASP/legacy2mcp/pull/363">OWASP/legacy2mcp #363</a> ? <a href="https://github.com/precogly/precogly/pull/786">precogly/precogly #786</a> ? <a href="https://github.com/precogly/precogly/pull/772">precogly/precogly #772</a>
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Six most recently updated pull requests to repositories owned by others. [View all on GitHub](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AAshuArmada+-user%3AAshuArmada&type=pullrequests). Refreshed daily.</sub>

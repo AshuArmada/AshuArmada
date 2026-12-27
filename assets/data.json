@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "user": {
   "repos": 20
  },
@@ -143,6 +143,12 @@
  "commits": [
   {
    "repo": "cve-lite-cli",
+   "sha": "ae354a0",
+   "message": "docs: add a per-release accuracy and health\u2026",
+   "date": "2026-12-24T16:17:31Z"
+  },
+  {
+   "repo": "cve-lite-cli",
    "sha": "76cfbcc",
    "message": "docs: store the accuracy and health measure\u2026",
    "date": "2026-12-24T16:56:13Z"
@@ -152,12 +158,6 @@
    "sha": "61ae430",
    "message": "docs(analyze): explain comments and docstri\u2026",
    "date": "2026-12-24T17:50:50Z"
-  },
-  {
-   "repo": "AshuArmada",
-   "sha": "06c9fc7",
-   "message": "chore: refresh profile assets",
-   "date": "2026-12-25T10:57:28Z"
   },
   {
    "repo": "legacy2mcp",
@@ -173,8 +173,15 @@
   }
  ],
  "contributions": {
-  "total": 30,
+  "total": 32,
   "items": [
+   {
+    "repo": "OWASP/cve-lite-cli",
+    "number": 2458,
+    "title": "fix(python): report attached -e editable installs as skipped",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2458",
+    "state": "open"
+   },
    {
     "repo": "OWASP/cve-lite-cli",
     "number": 2457,
@@ -184,16 +191,23 @@
    },
    {
     "repo": "OWASP/legacy2mcp",
-    "number": 363,
-    "title": "fix(db): validate filterable_columns against columns allowlist",
-    "url": "https://github.com/OWASP/legacy2mcp/pull/363",
+    "number": 378,
+    "title": "fix(db): preserve SQL casts, literals, identifiers, and comments in named queries",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/378",
     "state": "open"
    },
    {
-    "repo": "OWASP/cve-lite-cli",
-    "number": 2458,
-    "title": "fix(python): report attached -e editable installs as skipped",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2458",
+    "repo": "OWASP/legacy2mcp",
+    "number": 363,
+    "title": "fix(db): validate filterable_columns against columns allowlist",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/363",
+    "state": "merged"
+   },
+   {
+    "repo": "precogly/precogly",
+    "number": 786,
+    "title": "fix: cascade stale reference removal",
+    "url": "https://github.com/precogly/precogly/pull/786",
     "state": "open"
    },
    {
@@ -202,20 +216,6 @@
     "title": "fix: guard cyclonedx-guest lookups against Object.prototype keys",
     "url": "https://github.com/precogly/precogly/pull/772",
     "state": "open"
-   },
-   {
-    "repo": "DhruvSharma-05/crafted-captured",
-    "number": 18,
-    "title": "button updated",
-    "url": "https://github.com/DhruvSharma-05/crafted-captured/pull/18",
-    "state": "merged"
-   },
-   {
-    "repo": "DhruvSharma-05/crafted-captured",
-    "number": 17,
-    "title": "mobile view problems resolved",
-    "url": "https://github.com/DhruvSharma-05/crafted-captured/pull/17",
-    "state": "merged"
    }
   ]
  }
