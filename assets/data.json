@@ -1,21 +1,24 @@
 {
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "user": {
-  "repos": 20
+  "repos": 27
  },
  "languages": {
-  "TypeScript": 12198513,
-  "Python": 8460257,
-  "JavaScript": 1415308,
-  "CSS": 475675,
-  "HTML": 241870,
+  "Python": 23935247,
+  "TypeScript": 12766904,
+  "HTML": 2154843,
+  "JavaScript": 1417499,
+  "CSS": 477855,
   "MDX": 46735,
+  "Shell": 37573,
+  "Makefile": 31950,
   "Jinja": 17512,
+  "Dockerfile": 15796,
   "C#": 13950,
-  "Shell": 11453,
   "PowerShell": 10885,
-  "Dockerfile": 8039,
   "Batchfile": 7040,
+  "Gherkin": 4868,
+  "HCL": 921,
   "Mako": 704
  },
  "projects": [
@@ -60,12 +63,32 @@
    "has_readme": true
   },
   {
+   "id": 1513960873,
+   "name": "garak",
+   "url": "https://github.com/AshuArmada/garak",
+   "description": "Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection,...",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
    "id": 1265444681,
    "name": "gitify",
    "url": "https://github.com/AshuArmada/gitify",
    "description": "Gitify is an interactive Web + API learning application designed to teach Git and GitHub concepts visually. It translates command-line workflows into animated simulations so learners can see files, commits, branches, conflicts, remotes,...",
    "language": "JavaScript",
    "fork": false,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1513960872,
+   "name": "haystack",
+   "url": "https://github.com/AshuArmada/haystack",
+   "description": "Haystack is an open-source AI orchestration framework for building production-ready LLM applications in Python. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Build...",
+   "language": "",
+   "fork": true,
    "archived": false,
    "has_readme": true
   },
@@ -90,12 +113,32 @@
    "has_readme": true
   },
   {
+   "id": 1514801968,
+   "name": "mcp-server",
+   "url": "https://github.com/AshuArmada/mcp-server",
+   "description": "Quickstart \u00b7 Architecture \u00b7 Blog \u00b7 KEP-936 \u00b7 Roadmap \u00b7 Security \u00b7 Contributing The Kubeflow MCP Server exposes Kubeflow operations as Model Context Protocol (MCP) tools. AI agents (Claude, Cursor, Claude Code, or custom agents) can plan,...",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
    "id": 1294163791,
    "name": "nexus-retool",
    "url": "https://github.com/AshuArmada/nexus-retool",
    "description": "A no-code dashboard builder where customers connect REST/SQL data sources and an LLM assistant generates ready-to-edit dashboard layouts. Built-in component library covers charts, tables, file uploads, chat, knowledge graphs, and more....",
    "language": "TypeScript",
    "fork": false,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1514801967,
+   "name": "openfoodfacts-python",
+   "url": "https://github.com/AshuArmada/openfoodfacts-python",
+   "description": "This is the official Python SDK for the Open Food Facts project. It provides a simple interface to the Open Food Facts API and allows you to:",
+   "language": "",
+   "fork": true,
    "archived": false,
    "has_readme": true
   },
@@ -130,6 +173,36 @@
    "has_readme": true
   },
   {
+   "id": 1513960875,
+   "name": "robotoff",
+   "url": "https://github.com/AshuArmada/robotoff",
+   "description": "Robotoff is a service that generates predictions from product data such as images, text, and metadata. These predictions can individually or collectively be refined into actionable suggestions known as insights. Insights serve as...",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1514801969,
+   "name": "sdk",
+   "url": "https://github.com/AshuArmada/sdk",
+   "description": "Latest News \ud83d\udd25 [2026/03] The Kubeflow SDK v0.4 is officially released with SparkClient and ModelRegistryClient",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1514012300,
+   "name": "shramii-voice-agent",
+   "url": "https://github.com/AshuArmada/shramii-voice-agent",
+   "description": "Three agents call tomorrow's customers, confirm or move each visit, collect details and build the technicians' schedule. The calls are a text simulation with mock data. I built it with help from AI coding tools. The AI model only reads...",
+   "language": "Python",
+   "fork": false,
+   "archived": false,
+   "has_readme": true
+  },
+  {
    "id": 1039482909,
    "name": "spam-ham",
    "url": "https://github.com/AshuArmada/spam-ham",
@@ -142,44 +215,51 @@
  ],
  "commits": [
   {
-   "repo": "cve-lite-cli",
-   "sha": "ae354a0",
-   "message": "docs: add a per-release accuracy and health\u2026",
-   "date": "2026-12-24T16:17:31Z"
+   "repo": "robotoff",
+   "sha": "1a5930e",
+   "message": "chore: add required secrets to .env file",
+   "date": "2026-12-27T15:16:48Z"
   },
   {
-   "repo": "cve-lite-cli",
-   "sha": "76cfbcc",
-   "message": "docs: store the accuracy and health measure\u2026",
-   "date": "2026-12-24T16:56:13Z"
+   "repo": "robotoff",
+   "sha": "3b50c36",
+   "message": "chore(main): release 1.86.0 (#2026)",
+   "date": "2026-12-27T15:30:15Z"
   },
   {
-   "repo": "legacy2mcp",
-   "sha": "61ae430",
-   "message": "docs(analyze): explain comments and docstri\u2026",
-   "date": "2026-12-24T17:50:50Z"
+   "repo": "shramii-voice-agent",
+   "sha": "daf888d",
+   "message": "Voice AI agent for appliance repair visits",
+   "date": "2026-12-27T16:40:48Z"
   },
   {
-   "repo": "legacy2mcp",
-   "sha": "cfb7dca",
-   "message": "docs: add the one-command openIMIS demo vid\u2026",
-   "date": "2026-12-25T17:25:59Z"
+   "repo": "shramii-voice-agent",
+   "sha": "1534c87",
+   "message": "Understand times spoken as words",
+   "date": "2026-12-28T05:44:47Z"
   },
   {
-   "repo": "legacy2mcp",
-   "sha": "aff82e0",
-   "message": "fix(deps): allow zeep 5 on Python 3.11+ (GH\u2026",
-   "date": "2026-12-25T17:38:45Z"
+   "repo": "shramii-voice-agent",
+   "sha": "89a3ae0",
+   "message": "Add real phone calls through Twilio",
+   "date": "2026-12-28T06:23:02Z"
   }
  ],
  "contributions": {
-  "total": 32,
+  "total": 39,
   "items": [
    {
-    "repo": "OWASP/cve-lite-cli",
-    "number": 2458,
-    "title": "fix(python): report attached -e editable installs as skipped",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2458",
+    "repo": "openfoodfacts/robotoff",
+    "number": 2032,
+    "title": "fix(insights): keep packaging elements with unrelated material or recycling",
+    "url": "https://github.com/openfoodfacts/robotoff/pull/2032",
+    "state": "open"
+   },
+   {
+    "repo": "openfoodfacts/robotoff",
+    "number": 2033,
+    "title": "fix(flashtext): reset fuzzy curr_cost after failed partial match",
+    "url": "https://github.com/openfoodfacts/robotoff/pull/2033",
     "state": "open"
    },
    {
@@ -190,32 +270,25 @@
     "state": "open"
    },
    {
+    "repo": "openfoodfacts/openfoodfacts-python",
+    "number": 640,
+    "title": "fix(ocr): avoid ZeroDivisionError for vertical BoundingPoly vectors",
+    "url": "https://github.com/openfoodfacts/openfoodfacts-python/pull/640",
+    "state": "open"
+   },
+   {
+    "repo": "OWASP/legacy2mcp",
+    "number": 406,
+    "title": "fix(analyze): strip leading SQL comments before classifying sql_effect",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/406",
+    "state": "open"
+   },
+   {
     "repo": "OWASP/legacy2mcp",
     "number": 378,
     "title": "fix(db): preserve SQL casts, literals, identifiers, and comments in named queries",
     "url": "https://github.com/OWASP/legacy2mcp/pull/378",
-    "state": "open"
-   },
-   {
-    "repo": "OWASP/legacy2mcp",
-    "number": 363,
-    "title": "fix(db): validate filterable_columns against columns allowlist",
-    "url": "https://github.com/OWASP/legacy2mcp/pull/363",
     "state": "merged"
-   },
-   {
-    "repo": "precogly/precogly",
-    "number": 786,
-    "title": "fix: cascade stale reference removal",
-    "url": "https://github.com/precogly/precogly/pull/786",
-    "state": "open"
-   },
-   {
-    "repo": "precogly/precogly",
-    "number": 772,
-    "title": "fix: guard cyclonedx-guest lookups against Object.prototype keys",
-    "url": "https://github.com/precogly/precogly/pull/772",
-    "state": "open"
    }
   ]
  }
