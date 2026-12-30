@@ -73,7 +73,7 @@ I build at the intersection of **the web and machine learning** — LLM-backed t
 </picture>
 
 <!-- CONTRIBUTIONS:START -->
-<a href="https://github.com/deepset-ai/haystack/pull/14494">deepset-ai/haystack #14494</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2457">OWASP/cve-lite-cli #2457</a> ? <a href="https://github.com/dapr/dapr-agents/pull/1075">dapr/dapr-agents #1075</a> ? <a href="https://github.com/dapr/dapr-agents/pull/1076">dapr/dapr-agents #1076</a> ? <a href="https://github.com/oscal-compass/compliance-trestle/pull/2532">oscal-compass/compliance-trestle #2532</a> ? <a href="https://github.com/oscal-compass/compliance-trestle/pull/2531">oscal-compass/compliance-trestle #2531</a>
+<a href="https://github.com/OWASP/legacy2mcp/pull/539">OWASP/legacy2mcp #539</a> ? <a href="https://github.com/dapr/dapr-agents/pull/1099">dapr/dapr-agents #1099</a> ? <a href="https://github.com/oscal-compass/compliance-trestle/pull/2543">oscal-compass/compliance-trestle #2543</a> ? <a href="https://github.com/OWASP/legacy2mcp/pull/509">OWASP/legacy2mcp #509</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2457">OWASP/cve-lite-cli #2457</a> ? <a href="https://github.com/OWASP/legacy2mcp/pull/490">OWASP/legacy2mcp #490</a>
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Six most recently updated pull requests to repositories owned by others. [View all on GitHub](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AAshuArmada+-user%3AAshuArmada&type=pullrequests). Refreshed daily.</sub>

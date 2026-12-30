@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "user": {
   "repos": 30
  },
@@ -245,45 +245,66 @@
  ],
  "commits": [
   {
-   "repo": "haystack",
-   "sha": "f836048",
-   "message": "feat: add table_format option to `PPTXToDoc\u2026",
-   "date": "2026-12-23T17:45:26Z"
+   "repo": "compliance-trestle",
+   "sha": "ca5ef81",
+   "message": "fix: isolate remote cache entries by reques\u2026",
+   "date": "2026-12-22T13:57:07Z"
   },
   {
-   "repo": "haystack",
-   "sha": "604d296",
-   "message": "docs: sync Haystack API reference on Docusa\u2026",
-   "date": "2026-12-23T17:47:27Z"
+   "repo": "compliance-trestle",
+   "sha": "ebd4da3",
+   "message": "fix: resolve mypy errors in control writers\u2026",
+   "date": "2026-12-22T14:21:46Z"
   },
   {
-   "repo": "ReelFactory",
-   "sha": "273aa58",
-   "message": "Fix Windows desktop launch, packaging, and\u2026",
-   "date": "2026-12-27T18:04:23Z"
+   "repo": "legacy2mcp",
+   "sha": "61ae430",
+   "message": "docs(analyze): explain comments and docstri\u2026",
+   "date": "2026-12-24T17:50:50Z"
   },
   {
-   "repo": "ReelFactory",
-   "sha": "5c3ca3c",
-   "message": "Fix script review recovery, Growth critique\u2026",
-   "date": "2026-12-27T18:10:35Z"
+   "repo": "legacy2mcp",
+   "sha": "cfb7dca",
+   "message": "docs: add the one-command openIMIS demo vid\u2026",
+   "date": "2026-12-25T17:25:59Z"
   },
   {
-   "repo": "ReelFactory",
-   "sha": "d7172dc",
-   "message": "Merge pull request #14 from AshuArmada/fix/\u2026",
-   "date": "2026-12-29T09:45:18Z"
+   "repo": "legacy2mcp",
+   "sha": "aff82e0",
+   "message": "fix(deps): allow zeep 5 on Python 3.11+ (GH\u2026",
+   "date": "2026-12-25T17:38:45Z"
   }
  ],
  "contributions": {
-  "total": 43,
+  "total": 52,
   "items": [
    {
-    "repo": "deepset-ai/haystack",
-    "number": 14494,
-    "title": "fix(tools): ignore non-string Annotated metadata in create_tool_from_function",
-    "url": "https://github.com/deepset-ai/haystack/pull/14494",
+    "repo": "OWASP/legacy2mcp",
+    "number": 539,
+    "title": "fix(discovery): resolve chained, RFC 6901, and sibling-bearing OpenAPI $refs",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/539",
     "state": "open"
+   },
+   {
+    "repo": "dapr/dapr-agents",
+    "number": 1099,
+    "title": "fix(prompt): raise TypeError on invalid number input and reject bool in prepare_inputs",
+    "url": "https://github.com/dapr/dapr-agents/pull/1099",
+    "state": "open"
+   },
+   {
+    "repo": "oscal-compass/compliance-trestle",
+    "number": 2543,
+    "title": "fix(oscal-catalog-to-csv): preserve Control Text in level=control and respect hierarchy",
+    "url": "https://github.com/oscal-compass/compliance-trestle/pull/2543",
+    "state": "open"
+   },
+   {
+    "repo": "OWASP/legacy2mcp",
+    "number": 509,
+    "title": "fix(discovery): map NUMBER/NUMERIC/DECIMAL to number and redact connect error",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/509",
+    "state": "merged"
    },
    {
     "repo": "OWASP/cve-lite-cli",
@@ -293,32 +314,11 @@
     "state": "open"
    },
    {
-    "repo": "dapr/dapr-agents",
-    "number": 1075,
-    "title": "fix(observability): keep workflow run suppression active across async calls",
-    "url": "https://github.com/dapr/dapr-agents/pull/1075",
-    "state": "open"
-   },
-   {
-    "repo": "dapr/dapr-agents",
-    "number": 1076,
-    "title": "fix(llm): format Anthropic tool_choice in StructureHandler.generate_request",
-    "url": "https://github.com/dapr/dapr-agents/pull/1076",
-    "state": "open"
-   },
-   {
-    "repo": "oscal-compass/compliance-trestle",
-    "number": 2532,
-    "title": "fix: check x-trestle-template-version before filtering ignored keys",
-    "url": "https://github.com/oscal-compass/compliance-trestle/pull/2532",
-    "state": "open"
-   },
-   {
-    "repo": "oscal-compass/compliance-trestle",
-    "number": 2531,
-    "title": "fix: preserve common observation properties under multiprocessing",
-    "url": "https://github.com/oscal-compass/compliance-trestle/pull/2531",
-    "state": "open"
+    "repo": "OWASP/legacy2mcp",
+    "number": 490,
+    "title": "fix(discovery): parse IPv6 authorities in _normalize_host()",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/490",
+    "state": "merged"
    }
   ]
  }
