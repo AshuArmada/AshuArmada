@@ -1,23 +1,24 @@
 {
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "user": {
-  "repos": 30
+  "repos": 32
  },
  "languages": {
-  "Python": 32301909,
+  "Python": 35742457,
   "TypeScript": 12766904,
-  "HTML": 2155462,
-  "JavaScript": 1417564,
-  "CSS": 477854,
-  "Shell": 51916,
+  "HTML": 2173990,
+  "JavaScript": 1486345,
+  "CSS": 521650,
+  "Shell": 54030,
   "MDX": 46735,
-  "Makefile": 40889,
+  "Makefile": 41155,
   "Jinja": 21852,
-  "Dockerfile": 15796,
+  "Dockerfile": 16326,
   "C#": 13950,
   "PowerShell": 11301,
   "Batchfile": 7040,
   "Gherkin": 4868,
+  "Perl": 1134,
   "HCL": 921,
   "Mako": 704
  },
@@ -58,6 +59,16 @@
    "url": "https://github.com/AshuArmada/compliance-trestle",
    "description": "](https://img.shields.io/badge/platform-osx%20%7C%20linux%20%7C%20windows-orange.svg) ](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)",
    "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1518496178,
+   "name": "cve-bin-tool",
+   "url": "https://github.com/AshuArmada/cve-bin-tool",
+   "description": "The CVE Binary Tool is a free, open source tool to help you find known vulnerabilities in software, using data from the National Vulnerability Database (NVD) list of Common Vulnerabilities and...",
+   "language": "Python",
    "fork": true,
    "archived": false,
    "has_readme": true
@@ -137,6 +148,16 @@
    "name": "legacy2mcp",
    "url": "https://github.com/AshuArmada/legacy2mcp",
    "description": "Built for insurance and regulated enterprises: legacy2mcp helps insurers, third-party administrators (TPAs), claims operations and compliance teams safely connect AI agents",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
+   "id": 1518496225,
+   "name": "LLMForge",
+   "url": "https://github.com/AshuArmada/LLMForge",
+   "description": "LLMForge is the AI/LLM vulnerability module of OWASP VulnerableApp. It's a deliberately vulnerable FastAPI application that plugs into the existing VulnerableApp-facade ecosystem \u2014 the same one that already hosts the Java, JSP, and PHP...",
    "language": "",
    "fork": true,
    "archived": false,
@@ -245,24 +266,6 @@
  ],
  "commits": [
   {
-   "repo": "compliance-trestle",
-   "sha": "ca5ef81",
-   "message": "fix: isolate remote cache entries by reques\u2026",
-   "date": "2026-12-22T13:57:07Z"
-  },
-  {
-   "repo": "compliance-trestle",
-   "sha": "ebd4da3",
-   "message": "fix: resolve mypy errors in control writers\u2026",
-   "date": "2026-12-22T14:21:46Z"
-  },
-  {
-   "repo": "legacy2mcp",
-   "sha": "61ae430",
-   "message": "docs(analyze): explain comments and docstri\u2026",
-   "date": "2026-12-24T17:50:50Z"
-  },
-  {
    "repo": "legacy2mcp",
    "sha": "cfb7dca",
    "message": "docs: add the one-command openIMIS demo vid\u2026",
@@ -273,39 +276,29 @@
    "sha": "aff82e0",
    "message": "fix(deps): allow zeep 5 on Python 3.11+ (GH\u2026",
    "date": "2026-12-25T17:38:45Z"
+  },
+  {
+   "repo": "cve-bin-tool",
+   "sha": "4bbabfd",
+   "message": "fix(extractor): extract tar.gz ipk files if\u2026",
+   "date": "2026-12-31T09:46:49Z"
+  },
+  {
+   "repo": "cve-bin-tool",
+   "sha": "6f19abd",
+   "message": "feat(checker): add ettercap checker (#6894)",
+   "date": "2026-12-31T09:47:35Z"
+  },
+  {
+   "repo": "cve-bin-tool",
+   "sha": "aee1df0",
+   "message": "chore: update checkers table (#6908)",
+   "date": "2026-12-31T09:49:11Z"
   }
  ],
  "contributions": {
-  "total": 52,
+  "total": 62,
   "items": [
-   {
-    "repo": "OWASP/legacy2mcp",
-    "number": 539,
-    "title": "fix(discovery): resolve chained, RFC 6901, and sibling-bearing OpenAPI $refs",
-    "url": "https://github.com/OWASP/legacy2mcp/pull/539",
-    "state": "open"
-   },
-   {
-    "repo": "dapr/dapr-agents",
-    "number": 1099,
-    "title": "fix(prompt): raise TypeError on invalid number input and reject bool in prepare_inputs",
-    "url": "https://github.com/dapr/dapr-agents/pull/1099",
-    "state": "open"
-   },
-   {
-    "repo": "oscal-compass/compliance-trestle",
-    "number": 2543,
-    "title": "fix(oscal-catalog-to-csv): preserve Control Text in level=control and respect hierarchy",
-    "url": "https://github.com/oscal-compass/compliance-trestle/pull/2543",
-    "state": "open"
-   },
-   {
-    "repo": "OWASP/legacy2mcp",
-    "number": 509,
-    "title": "fix(discovery): map NUMBER/NUMERIC/DECIMAL to number and redact connect error",
-    "url": "https://github.com/OWASP/legacy2mcp/pull/509",
-    "state": "merged"
-   },
    {
     "repo": "OWASP/cve-lite-cli",
     "number": 2457,
@@ -314,11 +307,39 @@
     "state": "open"
    },
    {
-    "repo": "OWASP/legacy2mcp",
-    "number": 490,
-    "title": "fix(discovery): parse IPv6 authorities in _normalize_host()",
-    "url": "https://github.com/OWASP/legacy2mcp/pull/490",
+    "repo": "ossf/cve-bin-tool",
+    "number": 6905,
+    "title": "fix(console): strip paths before formatting and keep vendor in dedup",
+    "url": "https://github.com/ossf/cve-bin-tool/pull/6905",
+    "state": "open"
+   },
+   {
+    "repo": "ossf/cve-bin-tool",
+    "number": 6911,
+    "title": "fix(html): strip paths in embedded print-mode section",
+    "url": "https://github.com/ossf/cve-bin-tool/pull/6911",
+    "state": "open"
+   },
+   {
+    "repo": "ossf/cve-bin-tool",
+    "number": 6910,
+    "title": "fix(output): stringify CSV values and skip string CVEs in PDF metrics",
+    "url": "https://github.com/ossf/cve-bin-tool/pull/6910",
+    "state": "open"
+   },
+   {
+    "repo": "ossf/cve-bin-tool",
+    "number": 6903,
+    "title": "fix(output): include UNKNOWN-EXPLOIT in get_cve_summary",
+    "url": "https://github.com/ossf/cve-bin-tool/pull/6903",
     "state": "merged"
+   },
+   {
+    "repo": "SasanLabs/LLMForge",
+    "number": 52,
+    "title": "fix(lab): preserve explicit temperature=0.0 in prompt injection labs",
+    "url": "https://github.com/SasanLabs/LLMForge/pull/52",
+    "state": "open"
    }
   ]
  }
