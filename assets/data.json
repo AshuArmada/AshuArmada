@@ -1,26 +1,60 @@
 {
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "user": {
-  "repos": 32
+  "repos": 33
  },
  "languages": {
-  "Python": 35742457,
+  "Python": 41853308,
   "TypeScript": 12766904,
-  "HTML": 2173990,
-  "JavaScript": 1486345,
-  "CSS": 521650,
-  "Shell": 54030,
+  "C": 5401398,
+  "HTML": 3742189,
+  "Shell": 2253798,
+  "JavaScript": 1530747,
+  "C++": 944313,
+  "CSS": 526652,
+  "Java": 513657,
+  "Ruby": 415271,
+  "Perl": 265032,
+  "PHP": 200090,
+  "Assembly": 154188,
+  "M4": 147877,
+  "Emacs Lisp": 138215,
+  "Go": 93170,
+  "Roff": 60744,
+  "Makefile": 54603,
+  "C#": 54496,
+  "Rich Text Format": 51350,
   "MDX": 46735,
-  "Makefile": 41155,
+  "Ada": 46143,
+  "METAFONT": 42545,
+  "Ragel": 27606,
   "Jinja": 21852,
-  "Dockerfile": 16326,
-  "C#": 13950,
+  "Dockerfile": 18203,
+  "Batchfile": 17939,
   "PowerShell": 11301,
-  "Batchfile": 7040,
+  "SmPL": 6042,
   "Gherkin": 4868,
-  "Perl": 1134,
+  "Starlark": 3457,
+  "TeX": 3126,
+  "CoffeeScript": 2235,
+  "Hack": 2089,
+  "Objective-C++": 1790,
+  "Yacc": 1503,
+  "Vim Script": 1129,
   "HCL": 921,
-  "Mako": 704
+  "Objective-C": 914,
+  "Mako": 704,
+  "G-code": 579,
+  "1C Enterprise": 492,
+  "XSLT": 474,
+  "Awk": 248,
+  "Inno Setup": 235,
+  "sed": 185,
+  "AppleScript": 168,
+  "ASL": 150,
+  "CMake": 142,
+  "Swift": 93,
+  "Visual Basic .NET": 23
  },
  "projects": [
   {
@@ -234,6 +268,16 @@
    "has_readme": true
   },
   {
+   "id": 1520447229,
+   "name": "scancode-toolkit",
+   "url": "https://github.com/AshuArmada/scancode-toolkit",
+   "description": "ScanCode Toolkit is a set of code scanning tools that detect the origin (copyrights), license and vulnerabilities of code, packages and dependencies in a codebase. ScanCode Toolkit is an AboutCode project _.",
+   "language": "",
+   "fork": true,
+   "archived": false,
+   "has_readme": true
+  },
+  {
    "id": 1514801969,
    "name": "sdk",
    "url": "https://github.com/AshuArmada/sdk",
@@ -279,45 +323,38 @@
   },
   {
    "repo": "cve-bin-tool",
-   "sha": "4bbabfd",
-   "message": "fix(extractor): extract tar.gz ipk files if\u2026",
-   "date": "2026-12-31T09:46:49Z"
+   "sha": "e0d0b7b",
+   "message": "fix(checker): stop reporting rustdoc as Apa\u2026",
+   "date": "2026-12-31T21:11:24Z"
   },
   {
    "repo": "cve-bin-tool",
-   "sha": "6f19abd",
-   "message": "feat(checker): add ettercap checker (#6894)",
-   "date": "2026-12-31T09:47:35Z"
+   "sha": "0cb0f2b",
+   "message": "fix(sbom): skip oci purls of container imag\u2026",
+   "date": "2026-12-31T21:20:21Z"
   },
   {
    "repo": "cve-bin-tool",
-   "sha": "aee1df0",
-   "message": "chore: update checkers table (#6908)",
-   "date": "2026-12-31T09:49:11Z"
+   "sha": "74fca6f",
+   "message": "fix(checker): report the right hplip versio\u2026",
+   "date": "2026-12-31T21:21:03Z"
   }
  ],
  "contributions": {
-  "total": 62,
+  "total": 66,
   "items": [
    {
+    "repo": "ossf/cve-bin-tool",
+    "number": 6980,
+    "title": "fix(output): skip string CVEs in PDF metrics table",
+    "url": "https://github.com/ossf/cve-bin-tool/pull/6980",
+    "state": "merged"
+   },
+   {
     "repo": "OWASP/cve-lite-cli",
-    "number": 2457,
-    "title": "fix: honor prodOnly for Yarn Berry lockfiles",
-    "url": "https://github.com/OWASP/cve-lite-cli/pull/2457",
-    "state": "open"
-   },
-   {
-    "repo": "ossf/cve-bin-tool",
-    "number": 6905,
-    "title": "fix(console): strip paths before formatting and keep vendor in dedup",
-    "url": "https://github.com/ossf/cve-bin-tool/pull/6905",
-    "state": "open"
-   },
-   {
-    "repo": "ossf/cve-bin-tool",
-    "number": 6911,
-    "title": "fix(html): strip paths in embedded print-mode section",
-    "url": "https://github.com/ossf/cve-bin-tool/pull/6911",
+    "number": 2458,
+    "title": "fix(python): report attached -e editable installs as skipped",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2458",
     "state": "open"
    },
    {
@@ -325,21 +362,28 @@
     "number": 6910,
     "title": "fix(output): stringify CSV values and skip string CVEs in PDF metrics",
     "url": "https://github.com/ossf/cve-bin-tool/pull/6910",
-    "state": "open"
+    "state": "closed"
    },
    {
-    "repo": "ossf/cve-bin-tool",
-    "number": 6903,
-    "title": "fix(output): include UNKNOWN-EXPLOIT in get_cve_summary",
-    "url": "https://github.com/ossf/cve-bin-tool/pull/6903",
-    "state": "merged"
+    "repo": "openfoodfacts/robotoff",
+    "number": 2028,
+    "title": "fix(off): include username and password in delete_image form data",
+    "url": "https://github.com/openfoodfacts/robotoff/pull/2028",
+    "state": "closed"
    },
    {
-    "repo": "SasanLabs/LLMForge",
-    "number": 52,
-    "title": "fix(lab): preserve explicit temperature=0.0 in prompt injection labs",
-    "url": "https://github.com/SasanLabs/LLMForge/pull/52",
-    "state": "open"
+    "repo": "openfoodfacts/robotoff",
+    "number": 2029,
+    "title": "fix(cache): write cached HTTP responses to the provided cache",
+    "url": "https://github.com/openfoodfacts/robotoff/pull/2029",
+    "state": "closed"
+   },
+   {
+    "repo": "openfoodfacts/robotoff",
+    "number": 2032,
+    "title": "fix(insights): keep packaging elements with unrelated material or recycling",
+    "url": "https://github.com/openfoodfacts/robotoff/pull/2032",
+    "state": "closed"
    }
   ]
  }
