@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "user": {
   "repos": 33
  },
@@ -311,38 +311,59 @@
  "commits": [
   {
    "repo": "legacy2mcp",
-   "sha": "cfb7dca",
-   "message": "docs: add the one-command openIMIS demo vid\u2026",
-   "date": "2026-12-25T17:25:59Z"
-  },
-  {
-   "repo": "legacy2mcp",
    "sha": "aff82e0",
    "message": "fix(deps): allow zeep 5 on Python 3.11+ (GH\u2026",
    "date": "2026-12-25T17:38:45Z"
   },
   {
-   "repo": "cve-bin-tool",
-   "sha": "e0d0b7b",
-   "message": "fix(checker): stop reporting rustdoc as Apa\u2026",
-   "date": "2026-12-31T21:11:24Z"
+   "repo": "scancode-toolkit",
+   "sha": "aba57c8",
+   "message": "Correct CHANGELOG content location",
+   "date": "2026-12-28T08:35:32Z"
   },
   {
-   "repo": "cve-bin-tool",
-   "sha": "0cb0f2b",
-   "message": "fix(sbom): skip oci purls of container imag\u2026",
-   "date": "2026-12-31T21:20:21Z"
+   "repo": "AshuArmada",
+   "sha": "e9aba2f",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-30T11:05:26Z"
   },
   {
-   "repo": "cve-bin-tool",
-   "sha": "74fca6f",
-   "message": "fix(checker): report the right hplip versio\u2026",
-   "date": "2026-12-31T21:21:03Z"
+   "repo": "AshuArmada",
+   "sha": "45b79c5",
+   "message": "chore: refresh profile assets",
+   "date": "2026-12-31T11:25:55Z"
+  },
+  {
+   "repo": "AshuArmada",
+   "sha": "4775222",
+   "message": "chore: refresh profile assets",
+   "date": "2027-01-01T11:39:54Z"
   }
  ],
  "contributions": {
-  "total": 66,
+  "total": 68,
   "items": [
+   {
+    "repo": "OWASP/legacy2mcp",
+    "number": 719,
+    "title": "fix(discovery): keep path and query names out of OpenAPI 3 request bodies",
+    "url": "https://github.com/OWASP/legacy2mcp/pull/719",
+    "state": "open"
+   },
+   {
+    "repo": "aboutcode-org/scancode-toolkit",
+    "number": 5764,
+    "title": "Recognize conda environment .yml files in package scans",
+    "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5764",
+    "state": "open"
+   },
+   {
+    "repo": "OWASP/cve-lite-cli",
+    "number": 2457,
+    "title": "fix: honor prodOnly for Yarn Berry lockfiles",
+    "url": "https://github.com/OWASP/cve-lite-cli/pull/2457",
+    "state": "merged"
+   },
    {
     "repo": "ossf/cve-bin-tool",
     "number": 6980,
@@ -362,27 +383,6 @@
     "number": 6910,
     "title": "fix(output): stringify CSV values and skip string CVEs in PDF metrics",
     "url": "https://github.com/ossf/cve-bin-tool/pull/6910",
-    "state": "closed"
-   },
-   {
-    "repo": "openfoodfacts/robotoff",
-    "number": 2028,
-    "title": "fix(off): include username and password in delete_image form data",
-    "url": "https://github.com/openfoodfacts/robotoff/pull/2028",
-    "state": "closed"
-   },
-   {
-    "repo": "openfoodfacts/robotoff",
-    "number": 2029,
-    "title": "fix(cache): write cached HTTP responses to the provided cache",
-    "url": "https://github.com/openfoodfacts/robotoff/pull/2029",
-    "state": "closed"
-   },
-   {
-    "repo": "openfoodfacts/robotoff",
-    "number": 2032,
-    "title": "fix(insights): keep packaging elements with unrelated material or recycling",
-    "url": "https://github.com/openfoodfacts/robotoff/pull/2032",
     "state": "closed"
    }
   ]

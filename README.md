@@ -76,7 +76,7 @@ I build at the intersection of **the web and machine learning** — LLM-backed t
 </picture>
 
 <!-- CONTRIBUTIONS:START -->
-<a href="https://github.com/ossf/cve-bin-tool/pull/6980">ossf/cve-bin-tool #6980</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2458">OWASP/cve-lite-cli #2458</a> ? <a href="https://github.com/ossf/cve-bin-tool/pull/6910">ossf/cve-bin-tool #6910</a> ? <a href="https://github.com/openfoodfacts/robotoff/pull/2028">openfoodfacts/robotoff #2028</a> ? <a href="https://github.com/openfoodfacts/robotoff/pull/2029">openfoodfacts/robotoff #2029</a> ? <a href="https://github.com/openfoodfacts/robotoff/pull/2032">openfoodfacts/robotoff #2032</a>
+<a href="https://github.com/OWASP/legacy2mcp/pull/719">OWASP/legacy2mcp #719</a> ? <a href="https://github.com/aboutcode-org/scancode-toolkit/pull/5764">aboutcode-org/scancode-toolkit #5764</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2457">OWASP/cve-lite-cli #2457</a> ? <a href="https://github.com/ossf/cve-bin-tool/pull/6980">ossf/cve-bin-tool #6980</a> ? <a href="https://github.com/OWASP/cve-lite-cli/pull/2458">OWASP/cve-lite-cli #2458</a> ? <a href="https://github.com/ossf/cve-bin-tool/pull/6910">ossf/cve-bin-tool #6910</a>
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Six most recently updated pull requests to repositories owned by others. [View all on GitHub](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AAshuArmada+-user%3AAshuArmada&type=pullrequests). Refreshed daily.</sub>
